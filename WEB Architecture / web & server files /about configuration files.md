@@ -1,3 +1,8 @@
+## Configuration Files (config.php, .env, web.config, settings.py)
+ * **Yeh kya hoti hain aur purpose kya hai:** Jab developer koi website banata hai, to woh har page ke code mein database ka password, API keys, ya email server ke credentials baar-baar nahi likhta. Woh saari settings ek central file mein rakhta hai jise configuration file kehte hain.
+ * **Agar yeh na hon to kya hoga:** Website ko pata hi nahi chalega ke kis database se connect hona hai, kis port par chalna hai, ya payment gateway ko kaun si secret key bhejni hai — poori app crash ho jayegi.
+ * **Kahan lagti hain aur khatra kya hai:** Yeh website ke root folder ya backend folder mein hoti hain. Normal halat mein server inka code execute karta hai, user ko dikhata nahi. Lekin agar backup ban jaye (config.php.bak) ya .env file public folder mein reh jaye, to attacker ko seedha database ka username, password, aur admin access mil jata hai.
+
 ### Q
 
 Tumny kaha ky database sy data manwany ky liye website ko database ky credentials chahie hoty hain lekin yeh haar baar yani haar web app ky haar page main chahie hoty hain iss liye iss problem ko solve krny ky liye configuration files main aisi settings ki jati hain ky web app ky jitny bhi pages hain iun sub main sirf aik page yani home page jis web app khulti hai wahan credentials mangy jaty hain or web app automatically yeh database ko dy kr data manwa leti hain users ko pata bhi nhi chalta. Ab API keys kya hain or email server ky credentials yeh mujy nhi pata kya hain.
